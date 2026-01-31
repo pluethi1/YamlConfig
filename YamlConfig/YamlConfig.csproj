@@ -1,5 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
+<PropertyGroup>
+  <PackageId>DisDicc</PackageId>
+  <Version>4.2.0</Version>
+  <Authors>starcrusher22</Authors>
+  <Company>cosco</Company>
+</PropertyGroup>
+
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
